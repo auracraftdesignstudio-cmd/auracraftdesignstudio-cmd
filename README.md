@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Welcome to AuraCraft Design Studio
 
-<!--
-**auracraftdesignstudio-cmd/auracraftdesignstudio-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting your digital aura — simple, seamless, and made to grow.
 
-Here are some ideas to get you started:
+We design thoughtful digital experiences that help businesses connect with people through clear UX, beautiful UI, and modern front-end development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What We Do
+
+🎨 UX/UI Design
+
+🌐 Modern Websites
+
+🧩 Design Systems
+
+📱 Responsive Interfaces
+
+♿ Accessibility (WCAG)
+
+⚡ Front-End Development
+
+## Our Mission
+
+Helping South African businesses build meaningful digital experiences that are simple, beautiful, and easy to use.
+
+---
+
+Follow our journey:
+
+📸 Instagram
+https://instagram.com/auracraft.designstudio
+
+🌐 Website
+(Coming Soon)
+
+Made with ❤️ in South Africa 🇿🇦
